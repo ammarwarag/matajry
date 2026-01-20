@@ -1,0 +1,479 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: Tahoma, Arial;
+}
+
+body {
+    background-color: #f4f3ed;
+    direction: rtl;
+}
+
+/* الحاوية الرئيسية */
+.sidebar_container {
+    display: flex;
+    flex-direction: rtl;
+    /* RTL */
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* السايدبار */
+.sidebar {
+    width: 300px;
+    background-color: #091060;
+    padding: 20px;
+    border-radius: 12px 0 0 12px;
+    margin: 20px;
+    flex-shrink: 0;
+}
+
+.sidebar h1 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+.sidebar ul li {
+    margin-bottom: 12px;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #091060;
+    color: #fff;
+    padding: 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background: #0056b3;
+}
+
+/* زر تسجيل الخروج */
+.sidebar ul li a.logout {
+    background: rgb(239, 3, 3);
+    margin-top: 50px;
+}
+
+.sidebar ul li a.logout:hover {
+    background: rgb(28, 198, 39);
+
+}
+
+/* ================= المحتوى ================= */
+
+.content_sec {
+    flex: 1;
+    /* ⭐ يغطي كل الفراغ */
+    padding: 30px;
+}
+
+/* صندوق إضافة القسم */
+.content_sec form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 420px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.content_sec label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #1666cf;
+}
+
+.content_sec input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.content_sec input:focus {
+    border-color: #1ABCFE;
+    outline: none;
+}
+
+/* زر الإضافة */
+.content_sec .add {
+    background: #091060;
+    color: #fff;
+    border: none;
+    padding: 10px 35px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.content_sec .add:hover {
+    background: #0095d9;
+}
+
+/* ================= الجدول ================= */
+
+.content_sec table {
+    width: 100%;
+    margin-top: 30px;
+    background: #fff;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.content_sec table th {
+    background: #091060;
+    color: #fff;
+    padding: 15px;
+    font-size: 16px;
+}
+
+.content_sec table td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* زر الحذف */
+.content_sec .delet {
+    background: rgb(227, 10, 10);
+    color: #fff;
+    border: none;
+    padding: 7px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.content_sec .delet:hover {
+    background: darkred;
+}
+
+/* ================= متجاوب ================= */
+
+@media(max-width: 768px) {
+    .sidebar_container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        margin: 0 0 15px 0;
+        border-radius: 0;
+    }
+
+    .content_sec {
+        padding: 15px;
+    }
+
+    .content_sec form {
+        max-width: 100%;
+    }
+}
+
+/* ===== ترحيب الأدمن ===== */
+.admin_box {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.admin_name {
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.admin_email {
+    color: #e9f6ff;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* =====جدول اضافة المنتجات ===== */
+table {
+    width:100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    font-size: 14px;
+}
+
+table th {
+    background: #091060;
+    color: #ffffff;
+    padding: 15px;
+}
+
+table td {
+    padding: 14px;
+    text-align: center;
+    border:1px solid #e3e4ebaf;
+    
+}
+
+/* ===== زر التعديل ===== */
+.edit {
+    background: #ffc107;
+    color: #150d0d;
+    border: none;
+    padding: 7px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.edit:hover {
+    background: #615530;
+}
+
+/* ===== زر الحذف ===== */
+.delet {
+    background: crimson;
+    color: #fff;
+    border: none;
+    padding: 7px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.delet:hover {
+    background: darkred;
+}
+
+/* ===== رسالة الخطأ ===== */
+.error {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 300px;
+    max-width: 500px;
+    background-color: #ffffff;
+    color: #721c24;
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    z-index: 9999;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    animation: fadeOutError 3s forwards;
+}
+
+/* حركة الاختفاء */
+@keyframes fadeOutError {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -55%);
+    }
+
+    15% {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+/* ===== رسالة النجاح ===== */
+.success {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 300px;
+    max-width: 500px;
+    background-color: #d4edda;
+    color: #155724;
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    z-index: 9999;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+
+    /* ⏱️ تختفي بعد 3 ثواني */
+    animation: hideSuccess 3s forwards;
+}
+
+@keyframes hideSuccess {
+    0% {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+
+/* =====  start addprodect ===== */
+
+
+
+/* تنسيق الحاوية الرئيسية */
+.admin-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    padding: 20px;
+    direction: rtl;
+    /* للغة العربية */
+}
+
+.form_container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.form_container h1 {
+    color: #050e2c;
+    font-size: 24px;
+    margin-bottom: 25px;
+    text-align: center;
+    border-bottom: 2px solid #1ABCFE;
+    padding-bottom: 10px;
+}
+
+/*  تنسيق مجموعات الإدخال المنتجات*/
+.input-group {
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #1ABCFE;
+    box-shadow: 0 0 5px #1ABCFE;
+}
+
+/* تنسيق زر الإضافة */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #050e2c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #1ABCFE;
+    transform: translateY(-2px);
+}
+
+/* تنسيق خاص لمدخل الملفات */
+input[type="file"] {
+    background-color: #d4d8d9;
+    cursor: pointer;
+}
+
+
+/* =====  rnd addprodect ===== */
+
+
+
+/* =====  start prodect ===== */
+
+
+.update{
+
+    background: #ffc107;
+    color: #fff;
+    border: none;
+    padding: 7px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.update:hover {
+    background: #7c5e06;
+}
+
+.add_prodect2{
+     text-decoration: none;
+    padding: 15px;
+    background-color: #091060;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 20px ;
+    margin-top: 10px;
+   
+}
+.add_prodect2 a{
+   
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.prduct_comtainer{
+    display: flex;
+    padding: 15px;
+}
